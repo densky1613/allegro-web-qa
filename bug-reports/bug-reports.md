@@ -58,5 +58,5 @@ The page remains completely static. The mouse scroll wheel action triggers no mo
 
 \- \*\*Workaround:\*\* Pressing `Page Down` or dragging the browser scrollbar manually works.
 
-\- \*\*Cross-browser check:\*\* Issue does \*\*not\*\* reproduce on Mozilla Firefox (v123.0) — scrolli
+\- \*\*Cross-browser check:\*\* Issue does \*\*not\*\* reproduce on Mozilla Firefox (v123.0) — scrolling
 
