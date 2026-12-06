@@ -32,6 +32,6 @@ The goal of this project is to demonstrate practical web testing skills, includi
 
 \- \*\*Browsers Tested:\*\* Google Chrome (v122.0), Mozilla Firefox (v123.0)
 
-\- \*\*Tested URL:\*\* https://allegro.pl
+\- \*\*Tested URL:\*\* https://allegro.ua
 
 test ok
