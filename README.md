@@ -34,3 +34,4 @@ The goal of this project is to demonstrate practical web testing skills, includi
 
 \- \*\*Tested URL:\*\* https://allegro.pl
 
+test ok
